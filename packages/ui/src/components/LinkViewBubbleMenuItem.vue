@@ -23,7 +23,7 @@ const props = withDefaults(
 
 <template>
   <template v-if="visible({ editor })">
-    <VDropdown class=":uno: inline-flex" :triggers="['click']" :popper-triggers="['click']">
+    <VDropdown class=":uno: inline-flex" :triggers="['click']">
       <BubbleButton
         :text="type?.({ editor }).title"
         show-more-indicator

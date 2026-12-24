@@ -6,17 +6,18 @@
     "type-check": "vue-tsc --noEmit -p tsconfig.json --composite false"
   },
   "dependencies": {
-    "@halo-dev/api-client": "^2.26.0",
-    "@halo-dev/components": "^2.26.0",
+    "@halo-dev/api-client": "^2.28.0",
+    "@halo-dev/components": "^2.28.0",
     "@halo-dev/hyperlink-card": "workspace:*",
-    "@halo-dev/richtext-editor": "^2.26.0",
-    "@halo-dev/ui-shared": "^2.26.0",
+    "@halo-dev/richtext-editor": "^2.28.0",
+    "@halo-dev/ui-shared": "^2.28.0",
     "axios": "^1.13.2",
     "floating-vue": "^5.2.2",
     "vue": "^3.5.43"
   },
   "devDependencies": {
-    "@halo-dev/ui-plugin-bundler-kit": "2.26.0",
+    "@halo-dev/design-tokens": "^2.28.0",
+    "@halo-dev/ui-plugin-bundler-kit": "2.28.0",
     "@vitejs/plugin-vue": "^6.0.9",
     "@vue/tsconfig": "^0.8.1",
     "autoprefixer": "^10.4.22",

@@ -21,7 +21,7 @@ watch(
   <node-view-wrapper
     as="span"
     class=":uno: inline-block h-full"
-    :class="{ ':uno: ring-1': selected }"
+    :class="{ ':uno: ring-1 ring-ring': selected }"
   >
     <hyperlink-inline-card
       ref="cardRef"

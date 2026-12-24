@@ -4,7 +4,7 @@ import UnoCSS from "unocss/vite";
 import Icons from "unplugin-icons/vite";
 
 const OUT_DIR_PROD = "build/dist";
-const OUT_DIR_DEV = "../../build/resources/main/console";
+const OUT_DIR_DEV = "../../build/resources/main/ui";
 
 export default viteConfig({
   manifestPath: "../../src/main/resources/plugin.yaml",

@@ -19,7 +19,7 @@
       style:transform="scale(1.5) translate3d(0, 0, 0)"
       style:filter="blur(64px) saturate(4) contrast(90%)"
     ></div>
-    <div class="aspect-16/9 w-full sm:w-56 flex-none">
+    <div class="aspect-16/9 w-full sm:w-56 flex-none min-h-0">
       <img
         class="rounded-lg size-full object-cover"
         src={siteData?.image}
