@@ -1,5 +1,5 @@
 <div class="items-center w-full flex flex-col sm:flex-row relative p-2 gap-3">
-  <div class="aspect-16/9 w-full sm:w-56 flex-none z-[1] bg-skeleton rounded-lg animate-pulse"></div>
+  <div class="aspect-16/9 w-full sm:w-56 flex-none min-h-0 z-[1] bg-skeleton rounded-lg animate-pulse"></div>
 
   <div class="flex-auto shrink space-y-1 z-[1] overflow-hidden w-full">
     <div class="h-3 bg-skeleton rounded animate-pulse w-1/3"></div>

@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { VDropdown } from "@halo-dev/components";
+import { VPopover } from "@halo-dev/components";
 import { BubbleButton, type BubbleItemComponentProps, Input } from "@halo-dev/richtext-editor";
 import { computed } from "vue";
 import MingcuteLinkLine from "~icons/mingcute/link-line";
@@ -52,21 +52,23 @@ const target = computed({
 </script>
 
 <template>
-  <VDropdown class=":uno: inline-flex" :triggers="['click']" :distance="10">
-    <BubbleButton title="编辑链接">
-      <template #icon>
-        <MingcuteLinkLine />
-      </template>
-    </BubbleButton>
+  <VPopover :offset="10">
+    <div class=":uno: inline-flex">
+      <BubbleButton title="编辑链接">
+        <template #icon>
+          <MingcuteLinkLine />
+        </template>
+      </BubbleButton>
+    </div>
 
-    <template #popper>
-      <div class=":uno: w-80">
+    <template #content>
+      <div class=":uno: editor-hyperlink-card-ui w-80">
         <Input v-model="href" auto-focus label="链接地址" />
         <label class=":uno: mt-2 inline-flex items-center">
           <input v-model="target" type="checkbox" />
-          <span class=":uno: ml-2 text-sm text-gray-500">在新窗口中打开</span>
+          <span class=":uno: ml-2 text-control-md text-foreground-muted">在新窗口中打开</span>
         </label>
       </div>
     </template>
-  </VDropdown>
+  </VPopover>
 </template>

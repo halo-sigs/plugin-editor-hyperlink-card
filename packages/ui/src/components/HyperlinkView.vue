@@ -20,8 +20,8 @@ watch(
 <template>
   <node-view-wrapper
     as="div"
-    class=":uno: mb-0 mt-[0.75em] first:mt-0"
-    :class="{ ':uno: rounded-xl ring-1': selected }"
+    class=":uno: editor-hyperlink-card-ui mb-0 mt-[0.75em] first:mt-0"
+    :class="{ ':uno: rounded-md ring-1 ring-ring': selected }"
   >
     <hyperlink-card
       ref="cardRef"

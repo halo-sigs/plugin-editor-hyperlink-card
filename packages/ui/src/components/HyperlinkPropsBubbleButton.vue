@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import { HyperlinkInlineCardExtension } from "@/editor";
 import { axiosInstance } from "@halo-dev/api-client";
-import { VButton, VDropdown } from "@halo-dev/components";
+import { VButton, VPopover } from "@halo-dev/components";
 import { BubbleButton, type BubbleItemComponentProps, Input } from "@halo-dev/richtext-editor";
 import { computed, ref } from "vue";
 import MingcuteEdit4Line from "~icons/mingcute/edit-4-line";
@@ -118,15 +118,16 @@ async function handleGetSiteData() {
 </script>
 
 <template>
-  <!-- @vue-ignore -->
-  <VDropdown :dispose-timeout="null" class=":uno: inline-flex" :triggers="['click']" :distance="10">
-    <BubbleButton title="编辑属性">
-      <template #icon>
-        <MingcuteEdit4Line />
-      </template>
-    </BubbleButton>
+  <VPopover :offset="10">
+    <div class=":uno: inline-flex">
+      <BubbleButton title="编辑属性">
+        <template #icon>
+          <MingcuteEdit4Line />
+        </template>
+      </BubbleButton>
+    </div>
 
-    <template #popper>
+    <template #content>
       <div class=":uno: flex w-80 flex-col gap-3">
         <div>
           <VButton
@@ -165,5 +166,5 @@ async function handleGetSiteData() {
         ></FormKit>
       </div>
     </template>
-  </VDropdown>
+  </VPopover>
 </template>
