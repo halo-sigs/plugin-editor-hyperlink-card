@@ -62,7 +62,7 @@ const target = computed({
     </div>
 
     <template #content>
-      <div class=":uno: w-80">
+      <div class=":uno: editor-hyperlink-card-ui w-80">
         <Input v-model="href" auto-focus label="链接地址" />
         <label class=":uno: mt-2 inline-flex items-center">
           <input v-model="target" type="checkbox" />

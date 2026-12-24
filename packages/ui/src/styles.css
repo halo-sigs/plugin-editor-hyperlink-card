@@ -1,0 +1,7 @@
+@layer halo-plugins.editor-hyperlink-card {
+  .editor-hyperlink-card-ui {
+    --radius-md: var(--ui-radius-md);
+    --text-control-md-fontSize: var(--ui-control-font-size-md);
+    --text-control-md-lineHeight: var(--ui-control-line-height-md);
+  }
+}

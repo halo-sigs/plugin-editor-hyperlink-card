@@ -1,5 +1,6 @@
 import "@halo-dev/hyperlink-card/index.css";
 import { definePlugin } from "@halo-dev/ui-shared";
+import "./styles.css";
 
 export default definePlugin({
   components: {},

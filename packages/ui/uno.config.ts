@@ -22,16 +22,6 @@ export default defineConfig({
       preflights: [],
     },
   ],
-  rules: [
-    [/^rounded-xl$/, () => ({ "border-radius": "var(--ui-radius-xl)" })],
-    [
-      /^text-control-md$/,
-      () => ({
-        "font-size": "var(--ui-control-font-size-md)",
-        "line-height": "var(--ui-control-line-height-md)",
-      }),
-    ],
-  ],
   postprocess: [
     (util) => {
       if (util.selector?.startsWith("@property --un-")) {
